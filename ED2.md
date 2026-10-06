@@ -19,6 +19,8 @@ The main function of the product is to clean a comb effectively by removing hair
 | 11 | Separate the removed waste |
 | 12 | Collect the removed hair and dirt |
  
+## 2.2 Functional tree
+
 ```mermaid
 graph TD
     A[Clean Comb Automatically]
@@ -49,52 +51,52 @@ graph TD
 ```
 
 I removed the hidden placeholder nodes from the last version, since they can break rendering on GitHub. The sub-functions now stack vertically under each branch, which keeps the tree compact and close to square.
-## 2.3 Functional Clustering
- 
-Based on the function tree, the functions are grouped into the following clusters:
- 
-| Cluster | Functions Included |
-|---------|--------------------|
-| Comb Holding & Positioning | Hold the comb properly, position the comb for cleaning |
-| Cleaning Mechanism | Remove trapped hair, remove dust, remove dirt and particles, clean between comb teeth |
-| Drive & Motion | Rotate or move the cleaning mechanism, reach different areas of the comb |
-| Force & Protection | Apply suitable cleaning force, prevent damage to the comb |
-| Waste Management | Separate removed waste, collect removed hair and dirt |
- 
+
+
+
+
+### 2.3 Functional Clustering Diagram
+
 ```mermaid
-graph LR
-    subgraph C1[Comb Holding & Positioning]
-        f1[Hold the comb properly]
-        f2[Position the comb for cleaning]
-    end
-    subgraph C2[Cleaning Mechanism]
-        f4[Remove trapped hair]
-        f5[Remove dust]
-        f6[Remove dirt and particles]
-        f7[Clean between comb teeth]
-    end
-    subgraph C3[Drive & Motion]
-        f3[Rotate or move the cleaning mechanism]
-        f8[Reach different areas of the comb]
-    end
-    subgraph C4[Force & Protection]
-        f9[Apply suitable cleaning force]
-        f10[Prevent damage to the comb]
-    end
-    subgraph C5[Waste Management]
-        f11[Separate removed waste]
-        f12[Collect hair and dirt]
-    end
+flowchart TD
+
+    C1["Comb Holding & Positioning"]
+    C2["Cleaning Mechanism"]
+    C3["Drive & Motion"]
+    C4["Force & Protection"]
+    C5["Waste Management"]
+
+    C1 --> F1["Hold the comb properly"]
+    C1 --> F2["Position the comb for cleaning"]
+
+    C2 --> F3["Remove trapped hair"]
+    C2 --> F4["Remove dust"]
+    C2 --> F5["Remove dirt and particles"]
+    C2 --> F6["Clean between comb teeth"]
+
+    C3 --> F7["Rotate or move the cleaning mechanism"]
+    C3 --> F8["Reach different areas of the comb"]
+
+    C4 --> F9["Apply suitable cleaning force"]
+    C4 --> F10["Prevent damage to the comb"]
+
+    C5 --> F11["Separate removed waste"]
+    C5 --> F12["Collect hair and dirt"]
 ```
- 
+
+
+
+
 ## 2.4 Subsystems Identified
  
 ### 1. Comb Holding Subsystem
+
 Securely holds and positions the comb during the cleaning operation.
  
 - Hold the comb properly
 - Position the comb for cleaning
 - Prevent unwanted movement
+
 ### 2. Cleaning Mechanism Subsystem
 Physically removes hair, dust, dirt, and other particles from the comb.
  
@@ -103,6 +105,7 @@ Physically removes hair, dust, dirt, and other particles from the comb.
 - Remove dirt and other particles
 - Clean between comb teeth
 - Reach different areas of the comb
+
 ### 3. Drive & Motion Subsystem
 Provides and controls the movement required by the cleaning mechanism.
  
@@ -110,6 +113,7 @@ Provides and controls the movement required by the cleaning mechanism.
 - Move the cleaning mechanism
 - Control the cleaning motion
 - Apply suitable cleaning force
+
 ### 4. Waste Collection Subsystem
 Collects and contains the waste removed from the comb.
  
@@ -117,6 +121,7 @@ Collects and contains the waste removed from the comb.
 - Collect hair
 - Collect dust and dirt
 - Prevent waste from spreading
+
 ### Overall Product Architecture
  
 ```mermaid
@@ -136,6 +141,9 @@ graph TD
 ```
  
 The structure flows from **Main Function → Functions → Functional Clusters → Subsystems**.
+
+
+
 ## 2.5 Morphological Chart
 
 The morphological chart lists alternative solutions for each function from Section 2.1. Concepts are formed by combining one option from each row.
@@ -171,3 +179,18 @@ The morphological chart lists alternative solutions for each function from Secti
 | Prevent damage | Soft bristles | Rounded pin tips | Soft bristles | Soft bristles |
 | Separate waste | Gravity fall | Scraper strip | Mesh filter | Gravity fall |
 | Collect waste | Removable tray | Removable tray | Filtered dust bin | Drawer |
+
+### Concept Generation 
+
+## Concept 1
+
+<img width="1600" height="1092" alt="WhatsApp Image 2026-10-06 at 9 09 02 PM" src="https://github.com/user-attachments/assets/07826e73-9776-421a-86b6-07b59d922356" />
+
+## Concept 2
+<img width="1600" height="1024" alt="WhatsApp Image 2026-10-06 at 9 09 04 PM" src="https://github.com/user-attachments/assets/52bf2a85-9461-4b74-b292-50e8074c8293" />
+
+## Concept 3
+<img width="1600" height="930" alt="WhatsApp Image 2026-10-06 at 9 09 03 PM (1)" src="https://github.com/user-attachments/assets/f3c8cae4-84c2-4846-a2aa-d2fe19653f55" />
+
+## Concept 4
+<img width="1600" height="1048" alt="WhatsApp Image 2026-10-06 at 9 09 03 PM" src="https://github.com/user-attachments/assets/97e8aac6-0bba-4549-b87b-6698e9296c8b" />
