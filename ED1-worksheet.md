@@ -1,6 +1,6 @@
 1.Problem Defination
 
-* Need statement:
+ Need statement:
 Cleaning combs regularly is important for maintaining personal hygiene, but removing trapped hair, dust, and dirt from between the comb teeth can be difficult and inconvenient. There is a need for a low-cost and user-friendly comb cleaning machine that can automatically remove these impurities quickly and effectively, reducing the effort required for manual cleaning.
 1.1 Question and answer
 No.	Question	                                       Answer                                	                    Classification
