@@ -1,63 +1,139 @@
-2.Conceptual design and product architecture
+# 2. Conceptual Design and Product Architecture
+ 
+## 2.1 Establishing Functions
+ 
+The main function of the product is to clean a comb effectively by removing hair, dust, dirt, and other particles without damaging the comb.
+ 
+| No. | Function |
+|-----|----------|
+| 1 | Hold the comb properly |
+| 2 | Position the comb for cleaning |
+| 3 | Rotate or move the cleaning mechanism |
+| 4 | Remove trapped hair |
+| 5 | Remove dust from the comb |
+| 6 | Remove dirt and other particles |
+| 7 | Clean between the comb teeth |
+| 8 | Reach different areas of the comb |
+| 9 | Apply suitable cleaning force |
+| 10 | Prevent damage to the comb |
+| 11 | Separate the removed waste |
+| 12 | Collect the removed hair and dirt |
+ 
+```mermaid
+graph TD
+    A[Clean Comb Automatically]
 
+    A --> B[Hold & Position]
+    A --> C[Drive Mechanism]
+    A --> D[Clean Comb]
+    A --> E[Reach & Apply Cleaning]
+    A --> F[Manage Waste]
 
-2.1 Establishing functions
+    B --> B1[Hold comb]
+    B1 ~~~ B2[Position comb]
 
-         No.                             Function
+    C --> C1[Rotate]
+    C1 ~~~ C2[Move]
 
-          1                     Hold the comb properly
-          2                     Position the comb for cleaning
-          3                     Rotate or move the cleaning mechanism
-          4                     Remove trapped hair
-          5                     Remove dust from the comb
-          6                     Remove dirt and other particles
-          7                     Clean between the comb teeth
-          8                     Reach different areas of the comb
-          9                     Apply suitable cleaning force
-          10                    Prevent damage to the comb
-          11                    Separate the removed waste
-          12                    Collect the removed hair and dirt
+    D --> D1[Remove hair]
+    D1 ~~~ D2[Remove dust]
+    D2 ~~~ D3[Remove dirt]
+    D3 ~~~ D4[Clean between teeth]
 
-2.2 Function tree
+    E --> E1[Reach all areas]
+    E1 ~~~ E2[Apply force]
+    E2 ~~~ E3[Prevent damage]
 
+    F --> F1[Separate waste]
+    F1 ~~~ F2[Collect waste]
+```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-2.3 Functional clustering
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-2.4 Sub systems identified
- 1 Comb Holding Subsystem  
- 2 Cleaning Mechanism Subsystem  
- 3 Drive & Motion Subsystem  
- 4 Waste Collection Subsystem
+I removed the hidden placeholder nodes from the last version, since they can break rendering on GitHub. The sub-functions now stack vertically under each branch, which keeps the tree compact and close to square.
+## 2.3 Functional Clustering
+ 
+Based on the function tree, the functions are grouped into the following clusters:
+ 
+| Cluster | Functions Included |
+|---------|--------------------|
+| Comb Holding & Positioning | Hold the comb properly, position the comb for cleaning |
+| Cleaning Mechanism | Remove trapped hair, remove dust, remove dirt and particles, clean between comb teeth |
+| Drive & Motion | Rotate or move the cleaning mechanism, reach different areas of the comb |
+| Force & Protection | Apply suitable cleaning force, prevent damage to the comb |
+| Waste Management | Separate removed waste, collect removed hair and dirt |
+ 
+```mermaid
+graph LR
+    subgraph C1[Comb Holding & Positioning]
+        f1[Hold the comb properly]
+        f2[Position the comb for cleaning]
+    end
+    subgraph C2[Cleaning Mechanism]
+        f4[Remove trapped hair]
+        f5[Remove dust]
+        f6[Remove dirt and particles]
+        f7[Clean between comb teeth]
+    end
+    subgraph C3[Drive & Motion]
+        f3[Rotate or move the cleaning mechanism]
+        f8[Reach different areas of the comb]
+    end
+    subgraph C4[Force & Protection]
+        f9[Apply suitable cleaning force]
+        f10[Prevent damage to the comb]
+    end
+    subgraph C5[Waste Management]
+        f11[Separate removed waste]
+        f12[Collect hair and dirt]
+    end
+```
+ 
+## 2.4 Subsystems Identified
+ 
+### 1. Comb Holding Subsystem
+Securely holds and positions the comb during the cleaning operation.
+ 
+- Hold the comb properly
+- Position the comb for cleaning
+- Prevent unwanted movement
+### 2. Cleaning Mechanism Subsystem
+Physically removes hair, dust, dirt, and other particles from the comb.
+ 
+- Remove trapped hair
+- Remove dust
+- Remove dirt and other particles
+- Clean between comb teeth
+- Reach different areas of the comb
+### 3. Drive & Motion Subsystem
+Provides and controls the movement required by the cleaning mechanism.
+ 
+- Rotate the cleaning mechanism
+- Move the cleaning mechanism
+- Control the cleaning motion
+- Apply suitable cleaning force
+### 4. Waste Collection Subsystem
+Collects and contains the waste removed from the comb.
+ 
+- Separate removed waste
+- Collect hair
+- Collect dust and dirt
+- Prevent waste from spreading
+### Overall Product Architecture
+ 
+```mermaid
+graph TD
+    P[Automatic Comb Cleaner]
+ 
+    P --> H[Comb Holding Subsystem]
+    P --> CM[Cleaning Mechanism Subsystem]
+    P --> W[Waste Collection Subsystem]
+    P --> D[Drive & Motion Subsystem]
+ 
+    D -->|drives| CM
+    H -->|positions comb for| CM
+    CM -->|removed waste to| W
+    H -.->|holding / motion coordination| D
+    D -.->|motion coordination| W
+```
+ 
+The structure flows from **Main Function → Functions → Functional Clusters → Subsystems**.
+ 
