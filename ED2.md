@@ -146,39 +146,7 @@ The structure flows from **Main Function → Functions → Functional Clusters �
 
 ## 2.5 Morphological Chart
 
-The morphological chart lists alternative solutions for each function from Section 2.1. Concepts are formed by combining one option from each row.
-
-| No. | Function | Option 1 | Option 2 | Option 3 | Option 4 |
-|-----|----------|----------|----------|----------|----------|
-| 1 | Hold the comb properly | Spring-loaded clamp | Slot with side guides | Rubber friction grip | Clips on rotating disc |
-| 2 | Position the comb for cleaning | Fixed stopper | Guide rails | Locating pins | Indexing disc |
-| 3 | Rotate or move the cleaning mechanism | DC motor | Stepper motor + lead screw | Servo motor | Hand crank |
-| 4 | Remove trapped hair | Bristle brush | Pin rake | Scraper blade | Suction |
-| 5 | Remove dust | Soft brush | Air blower | Vacuum suction | Microfiber roller |
-| 6 | Remove dirt and other particles | Stiff-bristle roller | Sponge / microfiber pad | Ultrasonic bath | Scraper strip |
-| 7 | Clean between the comb teeth | Thin bristles | Pins / needles | Thin blade | Air jet |
-| 8 | Reach different areas of the comb | Roller across full width | Linear traverse | Rotating disc | Multi-axis arm |
-| 9 | Apply suitable cleaning force | Compliant bristles | Spring-loaded brush | Motor torque control | Fixed gap setting |
-| 10 | Prevent damage to the comb | Soft bristles | Torque limiter | Limit switches | Rounded pin tips |
-| 11 | Separate the removed waste | Gravity fall | Mesh filter | Cyclone separation | Scraper strip |
-| 12 | Collect the removed hair and dirt | Removable tray | Filtered dust bin | Disposable bag | Drawer |
-
-### Concept Combinations
-
-| Function | Concept 1: Brush Roller | Concept 2: Pin Rake | Concept 3: Brush + Vacuum | Concept 4: Holder Disc |
-|----------|------------------------|---------------------|---------------------------|------------------------|
-| Hold comb | Spring-loaded clamp | Spring-loaded clamp | Slot with side guides | Clips on rotating disc |
-| Position comb | Fixed stopper | Guide rails | Guide rails | Indexing disc |
-| Drive | DC motor | Stepper + lead screw | DC motor + fan | DC motor + belt |
-| Remove hair | Bristle brush | Pin rake | Bristle brush + suction | Bristle brush |
-| Remove dust | Soft brush | Soft brush | Vacuum suction | Soft brush |
-| Remove dirt | Stiff-bristle roller | Scraper strip | Stiff-bristle roller | Stiff-bristle roller |
-| Between teeth | Thin bristles | Pins / needles | Thin bristles | Thin bristles |
-| Reach areas | Roller across full width | Linear traverse | Roller across full width | Rotating disc |
-| Cleaning force | Compliant bristles | Motor torque control | Compliant bristles | Fixed gap setting |
-| Prevent damage | Soft bristles | Rounded pin tips | Soft bristles | Soft bristles |
-| Separate waste | Gravity fall | Scraper strip | Mesh filter | Gravity fall |
-| Collect waste | Removable tray | Removable tray | Filtered dust bin | Drawer |
+<img width="1536" height="1024" alt="WhatsApp Image 2026-10-07 at 12 36 29 PM" src="https://github.com/user-attachments/assets/a43f6717-7908-4792-bfe4-272a19106ea4" />
 
 ### Concept Generation 
 
