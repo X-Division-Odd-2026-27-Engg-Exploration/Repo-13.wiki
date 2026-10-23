@@ -1,12 +1,11 @@
-# 1. Problem Definition
 
-## Need Statement
+ Need Statement
 
 Cleaning combs regularly is important for maintaining personal hygiene, but removing trapped hair, dust, and dirt from between the comb teeth can be difficult and inconvenient. There is a need for a low-cost and user-friendly comb cleaning machine that can automatically remove these impurities quickly and effectively, reducing the effort required for manual cleaning.
 
----
 
-## 1.1 Questions and Answers
+
+## 3.1 Questions and Answers
 
 | No. | Question | Answer | Classification |
 |:---:|----------|--------|----------------|
@@ -23,7 +22,7 @@ Cleaning combs regularly is important for maintaining personal hygiene, but remo
 
 ---
 
-## 1.2 Basic Survey and Requirements
+## 3.2 Basic Survey and Requirements
 
 | No. | Observation from Survey | Requirement |
 |:---:|-------------------------|-------------|
@@ -35,7 +34,7 @@ Cleaning combs regularly is important for maintaining personal hygiene, but remo
 
 ---
 
-## 1.3 Identifying Client's Objectives
+## 3.3 Identifying Client's Objectives
 
 **Step 1: Prepare a list of design objectives**
 
@@ -53,7 +52,7 @@ Cleaning combs regularly is important for maintaining personal hygiene, but remo
 
 ---
 
-## 1.4 Identifying Constraints
+## 3.4 Identifying Constraints
 
 | No. | Constraint |
 |:---:|------------|
@@ -71,9 +70,9 @@ Cleaning combs regularly is important for maintaining personal hygiene, but remo
 
 > Develop a compact, safe, and easy-to-use comb cleaning machine that effectively cleans different types of combs without damaging them, while reducing cleaning time and effort.
 
----
 
-## 1.5 Establishing Functions
+
+## 3.5 Establishing Functions
 
 | No. | Function |
 |:---:|----------|
@@ -83,6 +82,6 @@ Cleaning combs regularly is important for maintaining personal hygiene, but remo
 | 4 | Clean between the teeth of the comb. |
 | 5 | Collect the removed waste after cleaning. |
 
-### Problem Definition (Version 1.3, Final)
+### Problem Definition (Version 1.3)
 
 > Combs are used regularly and can collect hair, dust, and other dirt between their teeth. Cleaning them by hand can be inconvenient and may not remove all the dirt effectively. Hence, a simple and affordable comb cleaning machine needs to be developed to remove unwanted particles efficiently. The machine should be compact, safe, easy to operate, and suitable for different types of combs while reducing the time and effort needed for cleaning.
